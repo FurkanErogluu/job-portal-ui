@@ -1,0 +1,8 @@
+{
+  "language": "turkish",
+  "enabledPlugins": {
+    "commit-commands@anthropic-plugin-directory": true
+  },
+  "respondToBashCommands": true  //bu kisim, bash komutlarina cevap vermesini saglar
+  
+}
