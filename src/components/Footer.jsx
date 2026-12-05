@@ -151,10 +151,16 @@ const Footer = () => {
                   <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 -inset-2"></div>
                 </a>
               </Tooltip>
-              <a className="group relative hover:text-white transition-colors duration-300">
-                <span className="relative z-10">Terms of Service</span>
-                <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
-              </a>
+
+              <Tooltip content="By using JobPortal, you agree to follow our rules for using the site, including providing accurate information and respecting other users.">
+                <a
+                  tabIndex={0}
+                  className="group relative hover:text-white focus-visible:text-white transition-colors duration-300"
+                >
+                  <span className="relative z-10">Terms of Service</span>
+                  <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300 -inset-2"></div>
+                </a>
+              </Tooltip>
               <Tooltip content="We use cookies to keep you signed in, remember your preferences, and understand how JobPortal is used so we can improve your experience.">
                 <a
                   tabIndex={0}
