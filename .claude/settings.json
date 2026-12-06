@@ -3,5 +3,10 @@
   "enabledPlugins": {
     "commit-commands@anthropic-plugin-directory": true
   },
-  "respondToBashCommands": true
+  "respondToBashCommands": true,
+  "statusLine": {
+    "type": "command",
+    "command": "python3 .claude/statusline.py",
+    "padding": 0
+  }
 }
